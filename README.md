@@ -1,5 +1,7 @@
 # Proxmox VE Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Provisions Kubernetes nodes as QEMU virtual machines on a **Proxmox VE** host via the PVE REST API: full clone from a template VM, cloud-init networking, extra disks, power control.
 
 ## Installation via HarborMaster CLI
@@ -67,3 +69,16 @@ Per-node fields: `bridge` (per-NIC bridge override) and `storage` (per-disk stor
 ## Build & install
 
 Built by `cmd/tools/buildplugins` into `plugins/drydocks/<os>/<arch>/proxmox.hdp` (+ this README as `proxmox.md`) like every in-tree plugin, or upload the binary in the Drydocks view / `harbormaster drydock install`.
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
